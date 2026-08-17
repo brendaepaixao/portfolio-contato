@@ -1,0 +1,32 @@
+/* Configurações gerais */
+body {
+    min-height: 100vh;
+    background-color: #f5f7fa;
+    font-family: Arial, sans-serif;
+}
+
+/* Área principal */
+main {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+/* Título */
+h1 {
+    font-weight: 700;
+    color: #212529;
+}
+
+/* Formulário */
+form {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Botão */
+.btn-primary {
+    font-weight: 600;
+}
